@@ -1,0 +1,98 @@
+site_name: 無料で学べる 日商簿記2級
+site_description: 日商簿記2級(商業簿記・工業簿記)の無料テキストと問題集。2027年度の出題範囲に対応し、3級の知識から2級の合格まで1章ずつ学べます。
+site_url: https://kim-parkchik.github.io/nissho-boki2/
+repo_url: https://github.com/kim-parkchik/nissho-boki2
+repo_name: kim-parkchik/nissho-boki2
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ja
+  features:
+    - navigation.instant
+    - navigation.top
+    - toc.follow
+    - search.highlight
+    - content.action.edit
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替え
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替え
+plugins:
+  - search:
+      lang: ja
+extra_css:
+  - stylesheets/sheets.css
+markdown_extensions:
+  - tables
+  - admonition
+  - md_in_html
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+      # 日本語の見出しでも GitHub と同じアンカー(#1-1-簿記とは など)になるようにする
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+# 章は書き上げたものから追加する(未作成のページを nav に入れると --strict で失敗するため)
+nav:
+  - はじめに: index.md
+  - 章立てと方針: syllabus.md
+  - 商業簿記:
+      - 第1章 2級の全体像と3級の復習: shogyo/01-overview.md
+      - 第2章 現金預金と銀行勘定調整表: shogyo/02-bank-reconciliation.md
+      - 第3章 商品売買: shogyo/03-merchandise.md
+      - 第4章 収益の認識: shogyo/04-revenue.md
+      - 第5章 債権・債務と債務の保証: shogyo/05-receivables.md
+      - 第6章 引当金: shogyo/06-allowances.md
+      - 第7章 有価証券: shogyo/07-securities.md
+      - 第8章 有形固定資産: shogyo/08-fixed-assets.md
+      - 第9章 無形固定資産と研究開発費: shogyo/09-intangibles.md
+      - 第10章 リース: shogyo/10-leases.md
+      - 第11章 外貨建取引: shogyo/11-foreign-currency.md
+      - 第12章 税金: shogyo/12-taxes.md
+      - 第13章 税効果会計: shogyo/13-tax-effect.md
+      - 第14章 株式会社の純資産: shogyo/14-equity.md
+      - 第15章 決算整理と精算表: shogyo/15-closing.md
+      - 第16章 財務諸表: shogyo/16-financial-statements.md
+      - 第17章 本支店会計: shogyo/17-branch.md
+      - 第18章 連結会計(1) 資本連結: shogyo/18-consolidation-1.md
+      - 第19章 連結会計(2) 連結会社間取引と連結財務諸表: shogyo/19-consolidation-2.md
+  - 工業簿記:
+      - 第1章 工業簿記の基礎: kogyo/01-basics.md
+      - 第2章 材料費: kogyo/02-materials.md
+      - 第3章 労務費: kogyo/03-labor.md
+      - 第4章 経費: kogyo/04-expenses.md
+      - 第5章 製造間接費: kogyo/05-overhead.md
+      - 第6章 部門別計算: kogyo/06-departments.md
+      - 第7章 個別原価計算: kogyo/07-job-order.md
+      - 第8章 総合原価計算(1): kogyo/08-process-1.md
+      - 第9章 総合原価計算(2): kogyo/09-process-2.md
+      - 第10章 製品の受払いと財務諸表: kogyo/10-reports.md
+      - 第11章 標準原価計算: kogyo/11-standard.md
+      - 第12章 CVP分析: kogyo/12-cvp.md
+      - 第13章 直接原価計算: kogyo/13-direct-costing.md
+  - 総合問題:
+      - 模擬試験 第1回: mock/mock-1.md
+      - 模擬試験 第2回: mock/mock-2.md
+      - 模擬試験 第3回: mock/mock-3.md
+      - 模擬試験 第4回: mock/mock-4.md
+      - 模擬試験 第5回: mock/mock-5.md
+  - 答案用紙:
+      - 答案用紙の使い方: sheets/index.md
+      - 仕訳(共通): sheets/journal.md
+      - 商業簿記 第14章〜第17章: sheets/shogyo-14-17.md
+      - 商業簿記 第19章: sheets/shogyo-19.md
+      - 工業簿記: sheets/kogyo.md
+      - 模擬試験 第1回: sheets/mock-1.md
+      - 模擬試験 第2回: sheets/mock-2.md
+      - 模擬試験 第3回: sheets/mock-3.md
+      - 模擬試験 第4回: sheets/mock-4.md
+      - 模擬試験 第5回: sheets/mock-5.md
